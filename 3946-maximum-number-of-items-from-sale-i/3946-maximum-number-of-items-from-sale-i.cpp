@@ -1,6 +1,5 @@
 class Solution {
 public:
-vector<int>vis;
     int dp[1001][1501][2];
     int sol(int i,int vis,vector<vector<int>>& items, int b){
         if(i>=items.size()||b<=0)return 0;
@@ -26,7 +25,6 @@ vector<int>vis;
             }
             items[i].push_back(t);
         }
-    vis.assign(1001,0);
         return sol(0,0,items,b);
     }
 };
