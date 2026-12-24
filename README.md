@@ -109,6 +109,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/Sumit-ParshadGit/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Sumit-ParshadGit/DSA/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/Sumit-ParshadGit/DSA/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sumit-ParshadGit/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Sumit-ParshadGit/DSA/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/Sumit-ParshadGit/DSA/tree/master/0836-rectangle-overlap) |
@@ -595,4 +596,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Sumit-ParshadGit/DSA/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sumit-ParshadGit/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
