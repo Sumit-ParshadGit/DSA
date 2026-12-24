@@ -154,6 +154,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/Sumit-ParshadGit/DSA/tree/master/0397-integer-replacement) |
 | [1323-maximum-69-number](https://github.com/Sumit-ParshadGit/DSA/tree/master/1323-maximum-69-number) |
 | [1386-cinema-seat-allocation](https://github.com/Sumit-ParshadGit/DSA/tree/master/1386-cinema-seat-allocation) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sumit-ParshadGit/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -274,6 +275,7 @@
 | [0072-edit-distance](https://github.com/Sumit-ParshadGit/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Sumit-ParshadGit/DSA/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/Sumit-ParshadGit/DSA/tree/master/0120-triangle) |
+| [0397-integer-replacement](https://github.com/Sumit-ParshadGit/DSA/tree/master/0397-integer-replacement) |
 | [0486-predict-the-winner](https://github.com/Sumit-ParshadGit/DSA/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Sumit-ParshadGit/DSA/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Sumit-ParshadGit/DSA/tree/master/0931-minimum-falling-path-sum) |
@@ -515,6 +517,7 @@
 | ------- |
 | [0136-single-number](https://github.com/Sumit-ParshadGit/DSA/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Sumit-ParshadGit/DSA/tree/master/0191-number-of-1-bits) |
+| [0397-integer-replacement](https://github.com/Sumit-ParshadGit/DSA/tree/master/0397-integer-replacement) |
 | [1386-cinema-seat-allocation](https://github.com/Sumit-ParshadGit/DSA/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Sumit-ParshadGit/DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Sumit-ParshadGit/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -582,6 +585,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/Sumit-ParshadGit/DSA/tree/master/0397-integer-replacement) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sumit-ParshadGit/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
