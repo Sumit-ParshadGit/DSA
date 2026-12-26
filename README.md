@@ -63,6 +63,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sumit-ParshadGit/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/Sumit-ParshadGit/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumit-ParshadGit/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-ParshadGit/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Sumit-ParshadGit/DSA/tree/master/3886-sum-of-sortable-integers) |
 ## Counting Sort
 |  |
@@ -104,6 +105,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sumit-ParshadGit/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Sumit-ParshadGit/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Sumit-ParshadGit/DSA/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-ParshadGit/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -262,6 +264,7 @@
 | [3731-find-missing-elements](https://github.com/Sumit-ParshadGit/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumit-ParshadGit/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sumit-ParshadGit/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-ParshadGit/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Sumit-ParshadGit/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Sumit-ParshadGit/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Sumit-ParshadGit/DSA/tree/master/3886-sum-of-sortable-integers) |
@@ -411,6 +414,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Sumit-ParshadGit/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Sumit-ParshadGit/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sumit-ParshadGit/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Sumit-ParshadGit/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
